@@ -1,0 +1,17 @@
+C:\Users\a2wx42\Desktop\hajos\hajos\bin\Debug\net8.0-windows\hajozasi_szabalyzat_kerdessor_BOM.txt
+C:\Users\a2wx42\Desktop\hajos\hajos\bin\Debug\net8.0-windows\hajos.exe
+C:\Users\a2wx42\Desktop\hajos\hajos\bin\Debug\net8.0-windows\hajos.deps.json
+C:\Users\a2wx42\Desktop\hajos\hajos\bin\Debug\net8.0-windows\hajos.runtimeconfig.json
+C:\Users\a2wx42\Desktop\hajos\hajos\bin\Debug\net8.0-windows\hajos.dll
+C:\Users\a2wx42\Desktop\hajos\hajos\bin\Debug\net8.0-windows\hajos.pdb
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\hajos.Form1.resources
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\hajos.csproj.GenerateResource.cache
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\hajos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\hajos.AssemblyInfoInputs.cache
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\hajos.AssemblyInfo.cs
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\hajos.csproj.CoreCompileInputs.cache
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\hajos.dll
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\refint\hajos.dll
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\hajos.pdb
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\hajos.genruntimeconfig.cache
+C:\Users\a2wx42\Desktop\hajos\hajos\obj\Debug\net8.0-windows\ref\hajos.dll
